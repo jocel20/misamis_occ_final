@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mount Malindang - Misamis Occidental Tourism Blog</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;900&family=Comic+Neue:wght@700&display=swap" rel="stylesheet" />
+
+  <style>
+    body {
+      background-image: url('../background_park.jpg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      font-family: 'Poppins', sans-serif;
+      color: #fff;
+      min-height: 100vh;
+      margin: 0;
+      padding-top: 70px;
+      background-repeat: no-repeat;
+    }
+
+    header {
+      background: rgba(29, 20, 3, 0.7);
+      padding: 15px 0;
+      text-align: center;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1030;
+    }
+
+    header h1 {
+      font-weight: 900;
+      font-size: 3rem;
+      letter-spacing: 2px;
+      margin: 0;
+      font-family: 'Comic Neue', cursive;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+    }
+
+    main.container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 40px 20px 80px;
+      background: rgba(29, 20, 3, 0.6);
+      border-radius: 15px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.6);
+    }
+
+    .description {
+      font-size: 1.15rem;
+      line-height: 1.6;
+      margin-bottom: 40px;
+      text-align: justify;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+      gap: 25px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.7);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px 10px;
+      color: #ddd;
+      font-size: 0.9rem;
+      margin-top: 50px;
+      user-select: none;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Mount Malindang</h1>
+</header>
+
+<main class="container" role="main">
+  <section class="description" aria-label="Description of Caluya Shrine">
+    <p>
+     Mt. Malindang is a majestic mountain range located in Misamis Occidental, renowned for its lush forests, rich biodiversity, and breathtaking panoramic views. 
+     As one of the most significant natural landmarks in the region, it serves as a vital watershed area supporting diverse flora and fauna, including endemic and endangered species. 
+     Mt. Malindang offers adventurous trekking opportunities for nature lovers, with trails that lead to waterfalls, scenic peaks, and cool highland climate. It is also culturally important to indigenous communities who inhabit the area, preserving centuries-old traditions and respect for the mountain’s natural heritage. Whether you seek tranquility, adventure, or a connection to nature, Mt. Malindang stands as a symbol of the region’s natural beauty and ecological importance.
+    </p>
+  </section>
+
+  <section class="gallery" aria-label="Gallery of Caluya Shrine images">
+    <img src="../mt 1.png" alt="" loading="lazy" />
+    <img src="../mt 2.png" alt="" loading="lazy" />
+    <img src="../mt 3.png" alt="" loading="lazy" />
+    <img src="../mt 4.jpg" alt="" loading="lazy" />
+    <img src="../mt 5.jpg" alt="" loading="lazy" />
+    <img src="../mt 6.jpg" alt="" loading="lazy" />
+  </section>
+</main>
+
+<footer>
+  &copy; 2025 Misamis Occidental Tourism Blog | All Rights Reserved
+</footer>
+
+<!-- Bootstrap JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bawbawon Island - Misamis Occidental Tourism Blog</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;900&family=Comic+Neue:wght@700&display=swap" rel="stylesheet" />
+
+  <style>
+    body {
+      background-image: url('../background_park.jpg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      font-family: 'Poppins', sans-serif;
+      color: #fff;
+      min-height: 100vh;
+      margin: 0;
+      padding-top: 70px;
+      background-repeat: no-repeat;
+    }
+
+    header {
+      background: rgba(29, 20, 3, 0.7);
+      padding: 30px 0;
+      text-align: center;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1030;
+    }
+
+    header h1 {
+      font-weight: 900;
+      font-size: 3rem;
+      letter-spacing: 2px;
+      margin: 0;
+      font-family: 'Comic Neue', cursive;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+    }
+
+    main.container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 40px 20px 80px;
+      background: rgba(29, 20, 3, 0.6);
+      border-radius: 15px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.6);
+    }
+
+    .description {
+      font-size: 1.15rem;
+      line-height: 1.6;
+      margin-bottom: 40px;
+      text-align: justify;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+      gap: 25px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.7);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px 10px;
+      color: #ddd;
+      font-size: 0.9rem;
+      margin-top: 50px;
+      user-select: none;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Bawbawon Island</h1>
+</header>
+
+<main class="container" role="main">
+  <section class="description" aria-label="Description of Bawbawon Island">
+    <p>
+     Bawbawon Island, located less than a kilometer off the shores of Plaridel in Misamis Occidental, is a serene and largely untouched destination known for its pristine white sand beaches, clear turquoise waters, and lush mangrove forests. 
+     The name "Bawbawon" comes from the local term meaning "shallow," referring to the surrounding shallow waters that make it accessible by boat during high tide.
+    </p>
+  </section>
+
+  <section class="gallery" aria-label="Gallery of Caluya Shrine images">
+    <img src="../caluya 1.jpg" alt="Caluya Shrine view 1" loading="lazy" />
+    <img src="../caluya 2.jpg" alt="Caluya Shrine view 2" loading="lazy" />
+    <img src="../caluya 3.jpg" alt="Caluya Shrine view 3" loading="lazy" />
+    <img src="../caluya  4.jpg" alt="Caluya Shrine view 4" loading="lazy" />
+    <img src="../caluya 5.jpg" alt="Caluya Shrine view 5" loading="lazy" />
+    <img src="../caluya 6.jpg" alt="Caluya Shrine view 6" loading="lazy" />
+  </section>
+</main>
+
+<footer>
+  &copy; 2025 Misamis Occidental Tourism Blog | All Rights Reserved
+</footer>
+
+<!-- Bootstrap JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
